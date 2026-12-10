@@ -20,7 +20,7 @@ export const DEMO_USERS = {
   },
   manager: {
     id: 'mgr-201',
-    name: 'Priya',
+    name: 'Priyanka',
     role: 'manager',
     title: 'Finance & Ops Lead',
     department: 'Finance',

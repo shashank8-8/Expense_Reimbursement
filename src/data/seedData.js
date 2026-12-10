@@ -11,7 +11,7 @@ export const STATUSES = ['Pending', 'Approved', 'Rejected', 'Paid'];
 export const DEMO_USERS = {
   employee: {
     id: 'emp-101',
-    name: 'Shashank',
+    name: 'Shashank R N',
     role: 'employee',
     title: 'Senior Product Engineer',
     department: 'Engineering',
